@@ -1,0 +1,16 @@
+# J. Y. Julian Wong
+
+> Personal portfolio website of Julian Wong, a software engineer. It showcases bespoke software projects, research areas and professional experience, and links out to contact details and open-source repositories.
+
+## Site
+
+- [Home](https://jyjwong.com/): Introduction, featured projects (PolarRec, Amphere Web App, RaceWatch, Biiah iOS App) and contact card.
+
+## Source and projects
+
+- [GitHub profile](https://github.com/jyjulianwong): All public repositories.
+- [Source of this site](https://github.com/jyjulianwong/jyjulianwong): React + TypeScript single-page app.
+- [Investment AI Suite](https://investment-ai-suite.jyjwong.com/): A collection of AI-powered tools for personal investment research.
+- [LasagnaStack docs](https://lasagnastack.jyjwong.com/): AI pipeline that turns raw video clips into an editable CapCut project.
+- [Turtle Quant 1 docs](https://turtle-quant-1.jyjwong.com/): Algorithmic equity trading assistant.
+- [Obsidian docs](https://obsidian-server.jyjwong.com/): Personal mTLS-based auth service.
